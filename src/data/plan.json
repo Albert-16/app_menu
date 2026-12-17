@@ -1,0 +1,1543 @@
+{
+  "meta": {
+    "version": "plan-3",
+    "fuente": "Plan Nutricional (PDF, versión 3)",
+    "nutricionista": "Dra. Marissa Maldonado Arita",
+    "nota_preparaciones": "Las porciones vienen del plan de la nutricionista. Las preparaciones marcadas como sugeridas las redactó Claude siguiendo sus métodos recomendados; no forman parte del plan original.",
+    "domingo": "Día libre: ella elige qué comer. Se recomienda usar las opciones de comida fuera de casa o repetir un día del plan."
+  },
+  "horarios_sugeridos": {
+    "desayuno": "07:00",
+    "almuerzo": "12:30",
+    "merienda": "16:00",
+    "cena": "19:00"
+  },
+  "dias": [
+    {
+      "dia": "lunes",
+      "comidas": [
+        {
+          "id": "lun-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Huevos rancheros",
+          "porciones": [
+            "2 huevos rancheros con 4 cdas de sofrito casero y cilantro al gusto",
+            "2 rodajas de jamón de pavo con 3 oz de queso seco",
+            "2 tortillas de maíz con ¼ de aguacate",
+            "1 taza de lechuga, pepino, tomate y zanahoria rallada",
+            "1 taza de té de canela"
+          ],
+          "preparacion_sugerida": [
+            "Prepara el sofrito: pica tomate, cebolla y chile dulce y cocínalos 5 min en sartén antiadherente con unas gotas de aceite en spray.",
+            "Agrega los 2 huevos sobre el sofrito, tapa y cocina a fuego bajo 4–5 min hasta que cuajen. Termina con cilantro.",
+            "Calienta las tortillas en comal y las rodajas de jamón de pavo 1 min por lado.",
+            "Mezcla la lechuga, pepino, tomate y zanahoria rallada.",
+            "Hierve una raja de canela en una taza de agua 5 min para el té."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Jamón de pavo",
+              "cantidad": 2,
+              "unidad": "rodaja",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Queso seco",
+              "cantidad": 3,
+              "unidad": "oz",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Tortilla de maíz",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Chile dulce",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cilantro",
+              "cantidad": 1,
+              "unidad": "manojo",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Lechuga",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Pepino",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Zanahoria",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Canela en raja",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "lun-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Fajitas de pollo con arroz y vegetales",
+          "porciones": [
+            "120 g (4 oz) de fajitas de pollo a la plancha con chile de colores",
+            "½ taza de arroz",
+            "2 tazas de ensalada de pepino con tomate",
+            "1 cdta de aceite de oliva",
+            "Condimentos naturales al gusto"
+          ],
+          "preparacion_sugerida": [
+            "Corta el pollo en tiras y sazona con sal, pimienta, paprika y comino.",
+            "Cocina el pollo en plancha caliente 6–7 min; agrega los chiles de colores en tiras los últimos 3 min.",
+            "Sirve con ½ taza de arroz cocido.",
+            "Pica pepino y tomate y aliña con la cucharadita de aceite de oliva, limón y sal."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Chile de colores",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Arroz",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Pepino",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "lun-merienda",
+          "tipo": "merienda",
+          "nombre": "Banano con almendras",
+          "porciones": [
+            "1 banano mediano",
+            "8 almendras"
+          ],
+          "preparacion_sugerida": [
+            "Listo para comer, sin preparación."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Banano",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Almendras",
+              "cantidad": 8,
+              "unidad": "unidad",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "lun-cena",
+          "tipo": "cena",
+          "nombre": "Ensalada Cobb",
+          "porciones": [
+            "1 taza de lechuga con ½ taza de espinaca",
+            "1 taza de tomate cherry, pepino y zanahoria rallada",
+            "½ taza de maíz y cilantro al gusto",
+            "2 huevos cocidos",
+            "¼ de aguacate en trocitos"
+          ],
+          "preparacion_sugerida": [
+            "Cuece los huevos 10 min en agua hirviendo, enfríalos y córtalos en cuartos.",
+            "Si el maíz es en mazorca, hiérvelo 8 min y desgránalo.",
+            "Coloca la lechuga y la espinaca de base y acomoda en filas el tomate, pepino, zanahoria, maíz, huevo y aguacate.",
+            "Aliña con limón, sal, pimienta y cilantro."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Lechuga",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Espinaca",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Tomate cherry",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Pepino",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Zanahoria",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Maíz dulce",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "martes",
+      "comidas": [
+        {
+          "id": "mar-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Avena reposada",
+          "porciones": [
+            "1 taza de avena en hojuelas con ½ taza de yogur griego o natural",
+            "1 cdta de semillas de chía",
+            "Canela al gusto; endulzante opcional (stevia o splenda)",
+            "1 taza de kiwi con fresas"
+          ],
+          "preparacion_sugerida": [
+            "La noche anterior mezcla la avena con el yogur, la chía, la canela y un chorrito de agua o leche descremada en un frasco.",
+            "Tapa y deja reposar en la refrigeradora toda la noche.",
+            "En la mañana endulza si quieres y cubre con el kiwi y las fresas picadas."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Avena en hojuelas",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Yogur griego natural",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Semillas de chía",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            },
+            {
+              "nombre": "Kiwi",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Fresas",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "frutas"
+            }
+          ]
+        },
+        {
+          "id": "mar-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Pechuga de pollo con hummus y vegetales",
+          "porciones": [
+            "120 g de pechuga de pollo a la plancha",
+            "½ taza de hummus",
+            "1 taza de ensalada de pepino, 1 taza de coliflor y 1 taza de pataste",
+            "1 cdta de aceite de oliva para preparar"
+          ],
+          "preparacion_sugerida": [
+            "Sazona la pechuga con sal, ajo en polvo y orégano; cocínala en plancha 5–6 min por lado.",
+            "Cuece la coliflor y el pataste al vapor 8–10 min hasta que estén tiernos.",
+            "Pica el pepino y aliña con limón y la cucharadita de aceite de oliva.",
+            "Sirve con ½ taza de hummus al lado."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Hummus",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "despensa"
+            },
+            {
+              "nombre": "Pepino",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Coliflor",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Pataste",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "mar-merienda",
+          "tipo": "merienda",
+          "nombre": "Fruta con yogur",
+          "porciones": [
+            "1 taza de fresas",
+            "½ taza de yogur natural",
+            "1 taza de té a su gusto (stevia opcional)"
+          ],
+          "preparacion_sugerida": [
+            "Lava y corta las fresas y sírvelas sobre el yogur.",
+            "Prepara el té en infusión 5 min."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Fresas",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Yogur natural",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Té",
+              "cantidad": 1,
+              "unidad": "bolsita",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "mar-cena",
+          "tipo": "cena",
+          "nombre": "Omelette con espinacas",
+          "porciones": [
+            "2 huevos en omelette con 1 taza de espinaca, tomate y cebolla",
+            "½ taza de frijoles guisados",
+            "¼ de plátano cocido",
+            "3 cdas de requesón",
+            "1 vaso de agua"
+          ],
+          "preparacion_sugerida": [
+            "Saltea la espinaca, tomate y cebolla picados 2–3 min en sartén antiadherente con aceite en spray.",
+            "Bate los huevos con sal y pimienta, viértelos sobre las verduras y cocina tapado a fuego bajo 4 min; dobla a la mitad.",
+            "Cuece el plátano en agua 15 min (o 12 min en freidora de aire) y sirve ¼.",
+            "Calienta los frijoles y acompaña con el requesón."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Espinaca",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Frijoles",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Plátano maduro",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Requesón",
+              "cantidad": 3,
+              "unidad": "cda",
+              "categoria": "lacteos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "miercoles",
+      "comidas": [
+        {
+          "id": "mie-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Tostadas catrachas",
+          "porciones": [
+            "2 tortillas de maíz con 2 huevos estrellados sin aceite",
+            "½ taza de frijoles y ¼ de aguacate repartidos en ambas tortillas",
+            "½ taza de tomate cherry en rebanadas",
+            "1 cdta de aceite de oliva para preparar",
+            "1 manzana roja pequeña"
+          ],
+          "preparacion_sugerida": [
+            "Tuesta las tortillas en comal o freidora de aire hasta que estén crujientes.",
+            "Prepara los huevos estrellados en sartén antiadherente tapada, sin aceite.",
+            "Unta los frijoles en las tortillas, coloca el huevo, el aguacate y el tomate cherry.",
+            "Sazona al gusto y acompaña con la manzana."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Tortilla de maíz",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Frijoles",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Tomate cherry",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Manzana roja",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            }
+          ]
+        },
+        {
+          "id": "mie-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Carne molida con papa al horno",
+          "porciones": [
+            "1½ taza de carne molida o 4 tortitas",
+            "1 papa mediana en rodajas al horno o salteada",
+            "2 tazas de vegetales (brócoli, pataste, zanahoria)",
+            "1 cdta de aceite de oliva"
+          ],
+          "preparacion_sugerida": [
+            "Corta la papa en rodajas, sazona con paprika y sal y hornea a 200 °C (o freidora de aire) 20–25 min.",
+            "Cocina la carne molida en sartén antiadherente con cebolla, ajo y especias 10 min, o forma 4 tortitas y ásalas a la plancha.",
+            "Cuece al vapor el brócoli, el pataste y la zanahoria 8 min.",
+            "Rocía las verduras con la cucharadita de aceite de oliva."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Carne molida magra",
+              "cantidad": 1.5,
+              "unidad": "taza",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Papa",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Brócoli",
+              "cantidad": 0.75,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Pataste",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Zanahoria",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "mie-merienda",
+          "tipo": "merienda",
+          "nombre": "Tostaditas de maíz con atún",
+          "porciones": [
+            "3 tortillas de maíz tostadas",
+            "3 cdas de atún",
+            "¼ de chismol"
+          ],
+          "preparacion_sugerida": [
+            "Prepara el chismol picando tomate, cebolla, chile dulce y cilantro con limón y sal.",
+            "Escurre el atún en agua y mézclalo con el chismol.",
+            "Sírvelo sobre las tostaditas."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Tortilla de maíz",
+              "cantidad": 3,
+              "unidad": "unidad",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Atún en agua",
+              "cantidad": 3,
+              "unidad": "cda",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Limón",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            }
+          ]
+        },
+        {
+          "id": "mie-cena",
+          "tipo": "cena",
+          "nombre": "Ensalada de pollo con manzana",
+          "porciones": [
+            "120 g de pollo a la plancha",
+            "1 taza de lechuga, 1 taza de espinaca, ½ taza de tomate cherry y ½ taza de pepino",
+            "½ manzana roja",
+            "1 taza de camote en trocitos",
+            "Cilantro y condimentos naturales; 1 vaso de agua"
+          ],
+          "preparacion_sugerida": [
+            "Pela y corta el camote en cubos; hornea o pasa por freidora de aire 15–18 min.",
+            "Cocina el pollo en plancha 5–6 min por lado y córtalo en tiras.",
+            "Mezcla lechuga, espinaca, tomate cherry, pepino y la manzana en láminas.",
+            "Agrega el pollo y el camote; aliña con limón, sal y cilantro."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Lechuga",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Espinaca",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Tomate cherry",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Pepino",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Manzana roja",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Camote",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "jueves",
+      "comidas": [
+        {
+          "id": "jue-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Avena reposada con frutos rojos",
+          "porciones": [
+            "2 huevos picados",
+            "1 taza de avena reposada con 1 cdta de chía y 1 cdta de stevia",
+            "½ taza de yogur natural con 1 cdta de chía",
+            "1 taza de fresas y moras",
+            "1 taza de té de canela"
+          ],
+          "preparacion_sugerida": [
+            "La noche anterior mezcla la avena con la chía, la stevia y agua o leche descremada; refrigera.",
+            "En la mañana cuece los huevos 10 min y pícalos.",
+            "Sirve la avena con el yogur, las fresas y moras encima.",
+            "Acompaña con el té de canela."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Avena en hojuelas",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Semillas de chía",
+              "cantidad": 2,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            },
+            {
+              "nombre": "Yogur natural",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Fresas",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Moras",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Canela en raja",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "jue-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Filete de pescado a la plancha con puré de papa",
+          "porciones": [
+            "120 g de filete de pescado",
+            "½ taza de puré de papa",
+            "1 taza de ejotes con arvejas y tomate",
+            "1 cdta de aceite de oliva"
+          ],
+          "preparacion_sugerida": [
+            "Sazona el pescado con sal, pimienta y limón; cocínalo en plancha 3–4 min por lado.",
+            "Hierve la papa 15 min y aplástala con un poco del agua de cocción y sal (sin mantequilla).",
+            "Cuece al vapor los ejotes y las arvejas 6 min y mézclalos con tomate picado.",
+            "Rocía con la cucharadita de aceite de oliva."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Filete de pescado",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Papa",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Ejotes",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Arvejas",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Limón",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "jue-merienda",
+          "tipo": "merienda",
+          "nombre": "Manzana verde con yogur",
+          "porciones": [
+            "1 taza de yogur",
+            "1 manzana verde",
+            "8 nueces"
+          ],
+          "preparacion_sugerida": [
+            "Corta la manzana en cubos y mézclala con el yogur y las nueces troceadas."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Yogur natural",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Manzana verde",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Nueces",
+              "cantidad": 8,
+              "unidad": "unidad",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "jue-cena",
+          "tipo": "cena",
+          "nombre": "Tostadas de huevo con aguacate",
+          "porciones": [
+            "2 rebanadas de pan integral",
+            "2 huevos estrellados",
+            "½ aguacate repartido en ambas rebanadas",
+            "Cilantro y tomate en trocitos",
+            "1 vaso de jugo de jamaica"
+          ],
+          "preparacion_sugerida": [
+            "Tuesta el pan integral.",
+            "Prepara los huevos estrellados en sartén antiadherente tapada, sin aceite.",
+            "Machaca el aguacate con sal y limón y úntalo sobre el pan; coloca el huevo, el tomate y el cilantro.",
+            "Para la jamaica: hierve las flores 10 min, cuela y endulza con stevia."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pan integral",
+              "cantidad": 2,
+              "unidad": "rebanada",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cilantro",
+              "cantidad": 1,
+              "unidad": "manojo",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Flor de jamaica",
+              "cantidad": 2,
+              "unidad": "cda",
+              "categoria": "despensa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "viernes",
+      "comidas": [
+        {
+          "id": "vie-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Sincronizada de jamón de pavo",
+          "porciones": [
+            "1 tortilla de harina integral",
+            "2 rodajas de jamón de pavo",
+            "3 cdas de requesón y 2 cdas de queso mozzarella",
+            "Tomate y espinaca",
+            "1 taza de yogur natural y 1 manzana"
+          ],
+          "preparacion_sugerida": [
+            "Sobre media tortilla coloca el requesón, el jamón, la mozzarella, el tomate y la espinaca.",
+            "Dobla y dora en comal o sartén antiadherente 2–3 min por lado hasta que el queso se derrita.",
+            "Acompaña con el yogur y la manzana."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Tortilla de harina integral",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Jamón de pavo",
+              "cantidad": 2,
+              "unidad": "rodaja",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Requesón",
+              "cantidad": 3,
+              "unidad": "cda",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Queso mozzarella",
+              "cantidad": 2,
+              "unidad": "cda",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Espinaca",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Yogur natural",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Manzana roja",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            }
+          ]
+        },
+        {
+          "id": "vie-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Pollo a la naranja con verduras",
+          "porciones": [
+            "½ taza de arroz blanco",
+            "120 g (1 taza) de pollo a la naranja, asado o a la plancha",
+            "1 taza de tomate cherry, 1 taza de cebolla y ½ taza de zanahoria",
+            "1 cdta de aceite de oliva"
+          ],
+          "preparacion_sugerida": [
+            "Marina el pollo 15 min en jugo de naranja natural, ajo, sal y pimienta.",
+            "Ásalo en plancha u horno a 200 °C 20 min, bañándolo con la marinada.",
+            "Saltea la cebolla, el tomate cherry y la zanahoria con la cucharadita de aceite de oliva 5 min.",
+            "Sirve con ½ taza de arroz."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Arroz",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Naranja",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Tomate cherry",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Zanahoria",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "vie-merienda",
+          "tipo": "merienda",
+          "nombre": "Palitos de zanahoria y apio con hummus",
+          "porciones": [
+            "1 taza de apio con zanahoria",
+            "½ taza de hummus"
+          ],
+          "preparacion_sugerida": [
+            "Corta el apio y la zanahoria en bastones y sírvelos con el hummus."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Apio",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Zanahoria",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Hummus",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "vie-cena",
+          "tipo": "cena",
+          "nombre": "Sopa de tortilla con pollo desmechado",
+          "porciones": [
+            "2 tazas de caldo de tortilla",
+            "1 taza de pollo desmechado",
+            "2 tortillas tostadas",
+            "¼ de aguacate con cilantro",
+            "1 cdta de aceite; limón, sal y especias; 1 vaso de agua"
+          ],
+          "preparacion_sugerida": [
+            "Cuece la pechuga en agua con cebolla, ajo y sal 20 min; desméchala y guarda el caldo (sin cubitos).",
+            "Licúa un tomate con un poco de cebolla y sofríelo con la cucharadita de aceite; agrégalo al caldo y hierve 5 min.",
+            "Corta las tortillas en tiras y tuéstalas en horno o freidora de aire.",
+            "Sirve el caldo con el pollo, las tiras de tortilla, el aguacate, cilantro y limón."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 120,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Tortilla de maíz",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Cilantro",
+              "cantidad": 1,
+              "unidad": "manojo",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Limón",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "sabado",
+      "comidas": [
+        {
+          "id": "sab-desayuno",
+          "tipo": "desayuno",
+          "nombre": "Panqueques de avena con fruta",
+          "porciones": [
+            "3 panqueques de avena",
+            "1 banano mediano",
+            "1 taza de moras o arándanos con 1 cdta de chía",
+            "1 cda de miel de abeja"
+          ],
+          "preparacion_sugerida": [
+            "Licúa ¾ taza de avena con 1 huevo, ½ taza de leche descremada, canela y una pizca de polvo de hornear.",
+            "Cocina 3 panqueques en sartén antiadherente con aceite en spray, 2 min por lado.",
+            "Sirve con el banano en rodajas, las moras, la chía y la miel."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Avena en hojuelas",
+              "cantidad": 0.75,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Huevo",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Leche descremada",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Banano",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Moras o arándanos",
+              "cantidad": 1,
+              "unidad": "taza",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Semillas de chía",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            },
+            {
+              "nombre": "Miel de abeja",
+              "cantidad": 1,
+              "unidad": "cda",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "sab-almuerzo",
+          "tipo": "almuerzo",
+          "nombre": "Pollo al horno con papa y ensalada verde",
+          "porciones": [
+            "2 porciones de pollo al horno",
+            "1 papa mediana cocida",
+            "2 tazas de ensalada verde",
+            "1 cdta de aceite de oliva"
+          ],
+          "preparacion_sugerida": [
+            "Sazona el pollo sin piel con ajo, paprika, orégano y sal; hornea a 200 °C 30–35 min.",
+            "Hierve la papa con cáscara 15–20 min.",
+            "Prepara la ensalada verde y aliña con la cucharadita de aceite de oliva y limón."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Pechuga de pollo",
+              "cantidad": 240,
+              "unidad": "g",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Papa",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Lechuga",
+              "cantidad": 2,
+              "unidad": "taza",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        },
+        {
+          "id": "sab-merienda",
+          "tipo": "merienda",
+          "nombre": "Tostadas de maíz con atún",
+          "porciones": [
+            "1 paquete de tostadas de maíz",
+            "4 cdtas de atún",
+            "2 cdtas de chismol"
+          ],
+          "preparacion_sugerida": [
+            "Mezcla el atún escurrido con el chismol y sírvelo sobre las tostadas."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Tostadas de maíz",
+              "cantidad": 1,
+              "unidad": "paquete",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Atún en agua",
+              "cantidad": 4,
+              "unidad": "cdta",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            }
+          ]
+        },
+        {
+          "id": "sab-cena",
+          "tipo": "cena",
+          "nombre": "Cena típica",
+          "porciones": [
+            "2 huevos estrellados",
+            "½ taza de frijoles licuados",
+            "¼ de aguacate",
+            "¼ de plátano cocido o en freidora de aire",
+            "4 cdas de sofrito casero (tomate, cebolla, chile dulce)",
+            "1 oz de queso; 1 cdta de aceite de oliva"
+          ],
+          "preparacion_sugerida": [
+            "Cocina el plátano en freidora de aire 12 min o hiérvelo 15 min.",
+            "Prepara el sofrito con tomate, cebolla y chile dulce en la cucharadita de aceite de oliva.",
+            "Haz los huevos estrellados en sartén antiadherente tapada.",
+            "Sirve con los frijoles calientes, el aguacate y el queso."
+          ],
+          "ingredientes": [
+            {
+              "nombre": "Huevo",
+              "cantidad": 2,
+              "unidad": "unidad",
+              "categoria": "proteinas"
+            },
+            {
+              "nombre": "Frijoles",
+              "cantidad": 0.5,
+              "unidad": "taza",
+              "categoria": "cereales"
+            },
+            {
+              "nombre": "Aguacate",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Plátano maduro",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "frutas"
+            },
+            {
+              "nombre": "Tomate",
+              "cantidad": 1,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Cebolla",
+              "cantidad": 0.25,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Chile dulce",
+              "cantidad": 0.5,
+              "unidad": "unidad",
+              "categoria": "verduras"
+            },
+            {
+              "nombre": "Queso seco",
+              "cantidad": 1,
+              "unidad": "oz",
+              "categoria": "lacteos"
+            },
+            {
+              "nombre": "Aceite de oliva",
+              "cantidad": 1,
+              "unidad": "cdta",
+              "categoria": "despensa"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meriendas_alternativas": [
+    {
+      "dia": "lunes",
+      "nombre": "Yogur con papaya",
+      "porciones": [
+        "¾ taza de yogur griego o natural",
+        "1 taza de fresa y papaya"
+      ]
+    },
+    {
+      "dia": "martes",
+      "nombre": "Palomitas naturales",
+      "porciones": [
+        "1 taza de palomitas naturales",
+        "1 vaso de jugo de jamaica"
+      ]
+    },
+    {
+      "dia": "miercoles",
+      "nombre": "Zanahoria con hummus",
+      "porciones": [
+        "1 taza de palitos de zanahoria",
+        "¼ taza de hummus"
+      ]
+    },
+    {
+      "dia": "jueves",
+      "nombre": "Pan integral con mantequilla de maní",
+      "porciones": [
+        "1 rebanada de pan integral",
+        "1 cda de mantequilla de maní",
+        "½ taza de fresas"
+      ]
+    },
+    {
+      "dia": "viernes",
+      "nombre": "Manzana con yogur",
+      "porciones": [
+        "1 taza de yogur griego",
+        "1 manzana"
+      ]
+    },
+    {
+      "dia": "sabado",
+      "nombre": "Tostada con requesón",
+      "porciones": [
+        "1 rodaja de pan integral",
+        "2 cdas de requesón",
+        "2 rodajas de tomate"
+      ]
+    }
+  ],
+  "comidas_fuera_de_casa": [
+    {
+      "nombre": "Pollo asado",
+      "porciones": [
+        "90–120 g de pechuga a la plancha",
+        "½ taza de arroz",
+        "2 tazas de verduras cocidas sin mantequilla",
+        "¼ de aguacate o 1 cdta de aceite de oliva"
+      ]
+    },
+    {
+      "nombre": "Pescado a la plancha con papa y ensalada",
+      "porciones": [
+        "100 g de pescado a la plancha",
+        "1 papa pequeña cocida",
+        "Ensalada de lechuga y pepino",
+        "Aderezo: limón o 1 cdta de aceite de oliva"
+      ]
+    },
+    {
+      "nombre": "Emparedado de pechuga de pollo",
+      "porciones": [
+        "2 rebanadas de pan 100% integral",
+        "1 taza de pechuga de pollo o pavo",
+        "¼ de aguacate, lechuga y pepino",
+        "Sin mayonesa ni salsas comerciales; acompañar con ensalada o fruta",
+        "Evitar papas fritas"
+      ]
+    }
+  ],
+  "recetas_del_plan": [
+    {
+      "nombre": "Tortilla de papa con vegetales",
+      "rinde": "2–3 porciones",
+      "tiempo": "25–30 min",
+      "ingredientes": [
+        "2 papas grandes (≈200 g)",
+        "2 huevos",
+        "½ taza de zanahoria rallada",
+        "½ taza de espinaca picada",
+        "¼ taza de cebolla picada",
+        "¼ taza de pimiento rojo picado",
+        "1 cdta de aceite de oliva",
+        "Sal y pimienta al gusto"
+      ],
+      "pasos": [
+        "Lavar y picar espinaca, cebolla y pimiento; rallar la zanahoria.",
+        "Pelar la papa, cortarla en cubos pequeños y cocerla al vapor o hervida hasta que esté tierna (≈10 min).",
+        "En sartén antiadherente con 1 cdta de aceite, saltear cebolla, pimiento, espinaca y zanahoria 3–4 min.",
+        "Batir los huevos con sal, pimienta y hierbas.",
+        "Añadir las papas y las verduras a los huevos y mezclar suavemente.",
+        "Calentar la sartén con unas gotas de aceite, verter la mezcla y cocinar a fuego medio 5–6 min por lado (con tapa).",
+        "Cortar en porciones y acompañar con ensalada fresca."
+      ]
+    }
+  ],
+  "frutas_bajo_indice_glucemico": [
+    {
+      "nombre": "Fresas",
+      "ig": 25
+    },
+    {
+      "nombre": "Arándanos",
+      "ig": 30
+    },
+    {
+      "nombre": "Moras",
+      "ig": 25
+    },
+    {
+      "nombre": "Manzana verde",
+      "ig": 35
+    },
+    {
+      "nombre": "Kiwi",
+      "ig": 39
+    },
+    {
+      "nombre": "Durazno",
+      "ig": 42
+    },
+    {
+      "nombre": "Pera",
+      "ig": 33
+    },
+    {
+      "nombre": "Guayaba",
+      "ig": 28
+    }
+  ],
+  "recomendaciones": {
+    "preparaciones": "A la plancha, baño maría, cocido, horneado, guisado, en salsa, en freidora de aire, o crudo en el caso de vegetales.",
+    "condimentos": "Especias naturales (sal, achiote, cúrcuma, paprika, curry, pimienta negra) y hierbas aromáticas (orégano, albahaca, menta).",
+    "evitar": [
+      "Cubitos, consomés y ablandadores",
+      "Frituras, empanizados y salsas grasosas",
+      "Mantequilla, crema y margarina",
+      "Gaseosas, té frío y jugos de caja o lata",
+      "Azúcar blanca o morena y ultraprocesados",
+      "Enlatados y precocinados"
+    ],
+    "preferir": [
+      "Carbohidratos de bajo índice glucémico: avena, arroz integral, quinoa, frijoles, lentejas, tortillas integrales",
+      "Fibra: verduras, frutas con cáscara, legumbres, semillas",
+      "Grasas saludables: aguacate, aceite de oliva, frutos secos",
+      "Proteínas magras: pollo sin piel, pescado, huevo, lácteos descremados"
+    ],
+    "agua": "1.5 a 2 litros al día (2 a 2.5 L si toma creatina)",
+    "ejercicio": "150 a 300 minutos por semana, o 4 veces por semana",
+    "utensilios": [
+      "Tazas medidoras",
+      "Cucharas medidoras",
+      "Báscula de alimentos"
+    ],
+    "suplementos": [
+      {
+        "nombre": "Omega 3",
+        "indicacion": "500–1000 mg de EPA/DHA, con alimentos"
+      },
+      {
+        "nombre": "Creatina monohidratada",
+        "indicacion": "3–5 g diarios, después de entrenar o a cualquier hora; disuelta en agua"
+      }
+    ],
+    "mensaje": "No te enfoques sólo en perder peso; enfócate en mejorar tu salud."
+  }
+}
