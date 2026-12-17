@@ -2,7 +2,6 @@
   "meta": {
     "version": "plan-3",
     "fuente": "Plan Nutricional (PDF, versión 3)",
-    "nutricionista": "Dra. Marissa Maldonado Arita",
     "nota_preparaciones": "Las porciones vienen del plan de la nutricionista. Las preparaciones marcadas como sugeridas las redactó Claude siguiendo sus métodos recomendados; no forman parte del plan original.",
     "domingo": "Día libre: ella elige qué comer. Se recomienda usar las opciones de comida fuera de casa o repetir un día del plan."
   },
@@ -1537,7 +1536,6 @@
         "nombre": "Creatina monohidratada",
         "indicacion": "3–5 g diarios, después de entrenar o a cualquier hora; disuelta en agua"
       }
-    ],
-    "mensaje": "No te enfoques sólo en perder peso; enfócate en mejorar tu salud."
+    ]
   }
 }
